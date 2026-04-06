@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 14px;
+      padding: 16px 20px;
+      color: #333;
+      min-width: 260px;
+    }
+    h2 {
+      font-size: 16px;
+      font-weight: 600;
+      margin: 0 0 12px;
+    }
+    label {
+      display: block;
+      padding: 6px 0;
+      cursor: pointer;
+    }
+    input[type="radio"] {
+      margin-right: 8px;
+    }
+    .saved {
+      color: #4CAF50;
+      font-size: 13px;
+      margin-top: 10px;
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+    .saved.visible {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <h2>Delimiter</h2>
+  <label><input type="radio" name="delimiter" value=" "> Space</label>
+  <label><input type="radio" name="delimiter" value=","> Comma</label>
+  <label><input type="radio" name="delimiter" value="&#10;"> Newline</label>
+  <div class="saved" id="saved">Saved</div>
+  <script src="options.js"></script>
+</body>
+</html>
